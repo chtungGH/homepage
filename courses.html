@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>數位課程與免費資源｜智柏數位教育 Smart Cypress Digital Education</title>
+  <meta name="description" content="探索智柏數位教育的 K-12 數位學習產品：國語文（成語數位）、英語（GEPT 全民英檢初級），以及免費資源區（互動式週期表、英語動詞三態）。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand" aria-label="智柏數位教育首頁">
+        <div class="brand-logo">
+          <img src="assets/images/logo.jpg" alt="智柏數位教育 Smart Cypress Digital Education Logo" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">智柏數位教育</span>
+          <span class="brand-tagline">Smart Cypress Digital Education</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="主要導覽">
+        <a href="index.html" class="nav-link">首頁</a>
+        <a href="courses.html" class="nav-link active">數位課程</a>
+        <a href="about.html" class="nav-link">關於智柏</a>
+        <a href="faq.html" class="nav-link">常見問題</a>
+        <a href="contact.html" class="nav-link">聯絡與體驗</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="contact.html#booking" class="btn btn-primary btn-sm">預約免費體驗</a>
+        <button class="mobile-toggle" type="button" aria-label="開啟導覽選單" aria-expanded="false">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <span class="section-badge">K-12 數位輔助學習</span>
+        <h1>數位課程與免費學習資源</h1>
+        <p>目前開放「成語數位」與「GEPT 全民英檢初級」，並設有免費資源區（互動式週期表、英語動詞三態）；<br />數學、理化、社會及進階英語認證將陸續推出。</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- 動態生成的上方 OVAL 橢圓分類標籤（最左側為「四大特色」，依 courses-data.js 的 enabled 狀態顯示） -->
+        <div id="courseFilterTabs" class="filter-tabs" role="tablist" aria-label="課程領域篩選"></div>
+
+        <!-- 動態生成的課程、免費資源或四大特色卡片 -->
+        <div id="courseGrid" class="grid-2"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand" style="margin-bottom: 14px;">
+            <div class="brand-logo">
+              <img src="assets/images/logo.jpg" alt="智柏數位教育 Logo" />
+            </div>
+            <div class="brand-text">
+              <span class="brand-name" style="color: #fff;">智柏數位教育</span>
+              <span class="brand-tagline" style="color: rgba(255,255,255,0.65);">Smart Cypress Digital Education</span>
+            </div>
+          </div>
+          <p style="font-size: 0.92rem; line-height: 1.7;">
+            專注於 K-12 國語文、英語、數學、理化與社會學科的溫暖數位輔助教育，陪伴孩子建立自信與自主學習力。
+          </p>
+        </div>
+        <div>
+          <h4>網站導覽</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">首頁</a></li>
+            <li><a href="courses.html">數位課程與免費資源</a></li>
+            <li><a href="about.html">關於智柏教育</a></li>
+            <li><a href="faq.html">常見問題</a></li>
+            <li><a href="contact.html">聯絡與體驗</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>目前開放產品</h4>
+          <ul class="footer-links">
+            <li><a href="courses.html">成語數位學習系統</a></li>
+            <li><a href="courses.html">GEPT 全民英檢初級</a></li>
+            <li><a href="courses.html">免費區：互動式週期表・動詞三態</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>聯絡我們</h4>
+          <ul class="footer-links">
+            <li>LINE 官方帳號：<strong>@787ubyzm</strong></li>
+            <li>Email：robertung.edu@gmail.com</li>
+            <li style="margin-top: 6px;">
+              <a href="contact.html#booking" class="btn btn-primary btn-sm">填寫線上表單諮詢</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 智柏數位教育 Smart Cypress Digital Education. All rights reserved.</span>
+        <span>用心陪伴每一位 K-12 學習者的成長旅程</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/courses-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
