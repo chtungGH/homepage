@@ -250,5 +250,22 @@ window.COURSE_ITEMS = [
       '<strong>即時自我測驗：</strong>考前快速複習高頻必考動詞'
     ],
     isFree: true
+  },
+  {
+    id: 'free-24-solar-terms',
+    category: 'free',
+    enabled: true,
+    tag: '免費學習資源',
+    tagType: 'sage',
+    title: '24 節氣探索樂園（四季小達人）',
+    description:
+      '專為國小中高年級打造的免費互動百科！透過四季大圓盤與插畫圖鑑認識 24 節氣的氣候、習俗美食與台灣農諺，還可挑戰 30 題互動測驗。',
+    features: [
+      '<strong>互動四季大圓盤與圖鑑：</strong>點擊圓盤或依春夏秋冬分類，輕鬆掌握 24 節氣順序與節氣歌',
+      '<strong>30 題挑戰與錯題重練：</strong>支援 30 題完整挑戰與 10 題快問快答，附詳細解析與錯題複習',
+      '<strong>中英雙語與字體切換：</strong>支援中文／英文雙語學習及小、中、大三段字體調整，護眼好讀'
+    ],
+    isFree: true,
+    externalUrl: 'https://chtunggh.github.io/Misc/24SolarTerms.html'
   }
 ];
